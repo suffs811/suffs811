@@ -1,3 +1,5 @@
+☕️♥️ [I love coffee!](https://buymeacoffee.com/suffs118)
+
 # hi, my name is Tanner 🚀
 
 i am exceedingly curious about many things relating to penetration testing, software development, and artificial intelligence/machine learning 🧠

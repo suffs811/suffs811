@@ -1,4 +1,4 @@
-☕️♥️ [I love coffee!](https://buymeacoffee.com/suffs118)
+**☕️♥️ [I love coffee!](https://buymeacoffee.com/suffs118)**
 
 # hi, my name is Tanner 🚀
 

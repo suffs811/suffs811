@@ -12,8 +12,8 @@ thanks for stopping by 👋
 
 **OpenC3 COSMOS**
 > [writeup](https://visionspace.com/openc3-cosmos-v7-0-0-security-issues-across-core-components/)
-- [GHSA-v529-vhwc-wfc5](https://github.com/OpenC3/cosmos/security/advisories/GHSA-v529-vhwc-wfc5)
-- [GHSA-2wvh-87g2-89hr](https://github.com/OpenC3/cosmos/security/advisories/GHSA-2wvh-87g2-89hr)
+- [CVE-2026-42087](https://github.com/OpenC3/cosmos/security/advisories/GHSA-v529-vhwc-wfc5)
+- [CVE-2026-42088](https://github.com/OpenC3/cosmos/security/advisories/GHSA-2wvh-87g2-89hr)
 
 ## [Pentesting Tools](https://github.com/suffs811/pentesting-tools)
 various pentesting scripts to make life easier (binq, cmds.py, nmapper, webrecon, fuzzler, terminator, subdomain-annihilator, md-table-gen)

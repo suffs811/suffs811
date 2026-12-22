@@ -16,12 +16,12 @@ thanks for stopping by 👋
 - [CVE-2026-42088](https://github.com/OpenC3/cosmos/security/advisories/GHSA-2wvh-87g2-89hr)
 
 ## [Cuneiform Language Training App](https://cuneiform.pro)
-an AI-powered language practice engine for intermediate and advanced-level learners. uses advanced learning techniques to help users overcome the intermediate language learning plateau.
+an AI-powered language practice engine for intermediate and advanced-level learners. uses advanced learning techniques to help users overcome the intermediate language learning plateau through high-output writing exercises.
 
 ## [Pentesting Tools](https://github.com/suffs811/pentesting-tools)
 various pentesting scripts to make life easier (binq, cmds.py, nmapper, webrecon, fuzzler, terminator, subdomain-annihilator, md-table-gen)
 
-## [Lit Pro](https://litpro.cloud)
+## [Lit Pro (Archived)](https://cuneiformsolutions.io/portfolio)
 an automated academic literature review tool using various machine learning/natural language processing techniques
 
 ## [GoEDR](https://github.com/suffs811/goedr)

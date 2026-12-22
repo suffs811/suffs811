@@ -21,8 +21,8 @@ an AI-powered language practice engine for intermediate and advanced-level learn
 ## [Pentesting Tools](https://github.com/suffs811/pentesting-tools)
 various pentesting scripts to make life easier (binq, cmds.py, nmapper, webrecon, fuzzler, terminator, subdomain-annihilator, md-table-gen)
 
-## [Lit Pro (Archived)](https://cuneiformsolutions.io/portfolio)
-an automated academic literature review tool using various machine learning/natural language processing techniques
+## [Cuneiform Solutions](https://cuneiformsolutions.io/portfolio)
+check out some projects i've worked on for business clients
 
 ## [GoEDR](https://github.com/suffs811/goedr)
 a simple, single-host EDR written in Go. React frontend, Go backend, custom Go noSQL ORM.
